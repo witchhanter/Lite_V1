@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <!-- ВСЕ ТАК ЖЕ, КАК В index.html -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Сайт | О нас</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Шапка (ТОЧНАЯ КОПИЯ из index.html) -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="header__logo">МойСайт</a>
+            <nav class="header__nav">
+                <a href="index.html" class="header__link">Главная</a>
+                <a href="about.html" class="header__link active">О нас</a>
+                <a href="contacts.html" class="header__link">Контакты</a>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Уникальный контент страницы "О нас" -->
+    <main class="main">
+        <div class="container">
+            <h1 class="main-title">О нашей компании</h1>
+            <p>Здесь вы можете рассказать о себе, своих целях и миссии.</p>
+            <p>Это отдельная HTML-страница, которая загружается мгновенно.</p>
+        </div>
+    </main>
+
+    <!-- Подвал (ТОЧНАЯ КОПИЯ из index.html) -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Мой Сайт. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Сайт | Главная</title>
+    <!-- Подключение стилей -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/media.css">
+    <!-- Предзагрузка шрифтов для оптимизации -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Иконка сайта (фавикон) -->
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="header__logo">МойСайт</a>
+            <nav class="header__nav">
+                <a href="index.html" class="header__link active">Главная</a>
+                <a href="about.html" class="header__link">О нас</a>
+                <a href="contacts.html" class="header__link">Контакты</a>
+            </nav>
+            <!-- Кнопка переключения темы (светлая/темная) -->
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Основное содержимое страницы -->
+    <main class="main">
+        <div class="container">
+            <h1 class="main-title">Добро пожаловать на наш сайт!</h1>
+            <p>Это главная страница. Здесь может быть ваш уникальный контент.</p>
+            <!-- Пример секции -->
+            <section class="features">
+                <div class="feature-card">
+                    <h3>Быстрая навигация</h3>
+                    <p>Теперь переходы между страницами не будут зависать.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Адаптивный дизайн</h3>
+                    <p>Сайт идеально отображается на любом устройстве.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Оптимизация</h3>
+                    <p>Все ресурсы загружаются быстро и эффективно.</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2024 Мой Сайт. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Подключение основного JavaScript файла -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>
